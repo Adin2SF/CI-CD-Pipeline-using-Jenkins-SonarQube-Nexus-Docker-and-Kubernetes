@@ -216,6 +216,8 @@ The pipeline consists of the following stages:
 
 The pipeline connects source control, code analysis, artifact management, containerization and Kubernetes deployment into a unified delivery workflow.
 
+![CI/CD Pipeline](pipeline2.png)
+
 ### 9. Deployment Verification and Cleanup
 
 After successful pipeline execution, the Kubernetes Pods and Services are checked to verify application deployment.
