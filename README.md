@@ -5,7 +5,7 @@ This project demonstrates an end-to-end CI/CD workflow for deploying a Java web 
 
 ## Architecture Diagram
 
-![CI/CD Architecture](representationaldiagram.png)
+![CI/CD Architecture](project2.png)
 
 ## Technologies Used
 
