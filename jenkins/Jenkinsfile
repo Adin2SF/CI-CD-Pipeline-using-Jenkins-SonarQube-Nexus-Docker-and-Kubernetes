@@ -27,7 +27,7 @@ pipeline {
         
         stage("Nexus Upload"){
             steps{
-                nexusArtifactUploader artifacts: [[artifactId: '01-maven-web-app', classifier: '', file: 'target/maven-web-app.war', type: 'war']], credentialsId: 'nexus-server', groupId: 'alphanov', nexusUrl: '3.108.63.133:8081', nexusVersion: 'nexus3', protocol: 'http', repository: 'ashokit-snapshot-repo', version: '3.0-SNAPSHOT'
+                nexusArtifactUploader artifacts: [[artifactId: '01-maven-web-app', classifier: '', file: 'target/maven-web-app.war', type: 'war']], credentialsId: 'nexus-server', groupId: 'alphanov', nexusUrl: '3.108.63.133:8081', nexusVersion: 'nexus3', protocol: 'http', repository: 'alphanov-snapshot-repo', version: '3.0-SNAPSHOT'
             }
         }
         
