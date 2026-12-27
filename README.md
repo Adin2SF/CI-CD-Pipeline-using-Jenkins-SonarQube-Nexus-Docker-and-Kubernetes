@@ -1,4 +1,4 @@
-# CI/CD Pipeline using Jenkins, Maven, Docker & Amazon EKS
+# CI/CD Pipeline using Jenkins, SonarQube, Nexus, Docker and Kubernetes
 
 ## Overview
 This project demonstrates the implementation of an automated CI/CD pipeline for a Java web application using Jenkins, Maven, SonarQube, Nexus Repository Manager, Docker, Docker Hub and Kubernetes on Amazon EKS.
