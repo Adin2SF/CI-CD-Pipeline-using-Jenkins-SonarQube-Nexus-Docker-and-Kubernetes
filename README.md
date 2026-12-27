@@ -8,16 +8,22 @@ The objective is to automate the application delivery process, starting from sou
 
 ![CI/CD Architecture](project2.png)
 
-## Technologies Used
+### Technologies Used
 
 - **Cloud:** AWS EC2, Amazon EKS, IAM
 - **CI/CD:** Jenkins
 - **Build Tool:** Maven
 - **Version Control:** Git, GitHub
+- **Code Quality:** SonarQube
+- **Artifact Repository:** Nexus Repository Manager 3
 - **Containerization:** Docker, Docker Hub
 - **Container Orchestration:** Kubernetes
 - **Command-Line Tools:** AWS CLI, kubectl, eksctl
 - **Application Server:** Apache Tomcat
+
+### Pipeline Workflow
+
+GitHub → Jenkins → Maven Build → SonarQube Analysis → Nexus Artifact Upload → Docker Image Build → Docker Hub Push → Kubernetes Deployment on Amazon EKS
 
 ---
 
